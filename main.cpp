@@ -4,7 +4,6 @@
 // === БЛОК ПОДКЛЮЧЕНИЙ: каждый участник добавляет свой заголовочный файл ===
 // #include "ivanov.h"
 #include "chernih.h"
-// #include "petrov.h"
 // === КОНЕЦ БЛОКА ПОДКЛЮЧЕНИЙ ===
 using namespace std;
 int main() {

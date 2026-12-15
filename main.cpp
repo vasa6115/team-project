@@ -2,20 +2,21 @@
 // Команда: Шелепов (в. 27, техлид), Черных (в. 25).
 #include <iostream>
 // === БЛОК ПОДКЛЮЧЕНИЙ: каждый участник добавляет свой заголовочный файл ===
+#include "chernih.h"
 #include "shelepov.h"
-// #include "petrov.h"
-// #include "sidorova.h"
 // === КОНЕЦ БЛОКА ПОДКЛЮЧЕНИЙ ===
 using namespace std;
 int main() {
 	setlocale(LC_ALL, "RU");
 	int choice;
-	double m, V, rho;
-
+	double m, h, E, V, rho;
 	do {
 		cout << "\n=== Командный проект: сборник расчётов ===\n";
 		// === БЛОК МЕНЮ: каждый участник добавляет свои пункты ===
-		cout << "\nКалькулятор === Вариант 27: расчёты плотности ===\n";
+		// cout << "\n*** Калькулятор. Вариант 25 ***\n";
+		cout << "1. Потенциальная энергия\n";
+		cout << "2. Высота подъема тела\n";
+		cout << "3. Масса тела\n";
 		cout << "4. Плотность (по массе и объёму)\n";
 		cout << "5. Масса (по плотности и объёму)\n";
 		cout << "6. Объём (по массе и плотности)\n";
@@ -25,6 +26,21 @@ int main() {
 		cin >> choice;
 		switch (choice) {
 			// === БЛОК ОБРАБОТКИ: каждый участник добавляет свои case ===
+		case 1:
+			cout << "Введите массу m и высоту h: ";
+			cin >> m >> h;
+			cout << "Потенциальная энергия = " << potentialEnergy(m, h) << endl;
+			break;
+		case 2:
+			cout << "Введите Энергию E и массу m: ";
+			cin >> E >> m;
+			cout << "Высота подъема тела = " << heightFromEnergy(E, m) << endl;
+			break;
+
+		case 3:
+			cout << "Введите Энергию E и высоту h: ";
+			cin >> E >> h;
+			cout << "Масса равна = " << massFromEnergy(E, h) << endl;
 		case 4:
 			cout << "Введите массу m и объём V: ";
 			cin >> m >> V;
